@@ -1,5 +1,7 @@
 # ShopTest – E-commerce QA Automation Framework
 
+**Live Playwright HTML Test Report:** https://sanjaygouda-17.github.io/shoptest-automation/
+
 ## 1. Project Objective
 
 **ShopTest** is a beginner-friendly, intermediate-level end-to-end (E2E) QA automation framework built with **Playwright Test** and **JavaScript (CommonJS)**.  
